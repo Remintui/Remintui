@@ -14,8 +14,8 @@
 
 ---
 
-### 🔨 Currently building: Watchman AI
-An AI-run home security system: cameras, smart locks, doorbell, garage door (any opener), sensors and smoke/CO. AI agents (Claude Haiku & Sonnet) triage camera events and run the escalation ladder from app to SMS to calls to professional dispatch. Safety rules are code-enforced and audited, so agents can escalate but never disarm or unlock. Local-first hub (Frigate + OpenVINO + Home Assistant) with an AWS demo deployed by GitHub Actions + OIDC on every push.
+### 🔨 Currently building: [SecGuard](https://secguard.flowopai.com)
+An AI-run home security system: cameras, smart locks, doorbell, garage door (any opener), sensors and smoke/CO. AI agents (Claude Haiku & Sonnet) triage camera events and run the escalation ladder from app to SMS to calls to professional dispatch. Safety rules are code-enforced and audited, so agents can escalate but never disarm or unlock. Local-first hub (Frigate + OpenVINO + Home Assistant) with an AWS demo deployed by GitHub Actions + OIDC on every push. **[Website](https://secguard.flowopai.com) · [Portal](https://secguard.flowopai.com/login)**
 
 ### 🚀 About me
 - 🏢 **Microsoft, Support Escalation Engineer – Azure Linux (2018–2026):** 2,000+ escalations for Fortune 500 companies, 3 security bugs found in Entra ID SSH login on Linux, Azure Linux Academy trainer
@@ -32,7 +32,7 @@ An AI-run home security system: cameras, smart locks, doorbell, garage door (any
 | ⚡ **FlowOps AI** 🟢 | 11-agent AI workforce for service businesses — voice agent calls leads in minutes and books; 10 background agents run the client lifecycle. Gated on 45 safety tests + 29 E2E checks | [Website](https://flowopai.com) · [Portal](https://portal.flowopai.com) |
 | 📣 **FlowOps Ads** 🟢 | AI ad automation on the Meta Marketing API — AI creatives, budget shifts within hard caps, approval-gated | [Website](https://flowopads.com) · [Portal](https://app.flowopads.com) |
 | 🎬 **Cinema Studio** 🟢 | 14-role multi-agent AI film studio — JSON screenplay, Veo/Kling/Seedance routing, lip-sync retakes, approval gates | [Open the App](https://studio.flowopai.com) |
-| 🛡️ **Watchman AI** 🔨 | AI home security — safety-railed AI agents, trusted arrival (face + phone), duress PIN, any-opener garage control, auto-dispatch. Python · FastAPI · Frigate · AWS · GitHub Actions | Building now · demo on request |
+| 🛡️ **SecGuard** 🟢 | AI home security — safety-railed AI agents, trusted arrival (face + phone), duress PIN, any-opener garage control, auto-dispatch. Python · FastAPI · Frigate · AWS · GitHub Actions | [Website](https://secguard.flowopai.com) · [Portal](https://secguard.flowopai.com/login) |
 | 📈 **AI Trader** 🟢 | Multi-asset AI trading assistant (stocks, crypto, forex, futures, options, indexes) with risk controls and daily targets | [Open the Portal](https://aitrader.flowopai.com) |
 | 🌍 **Glosavida** (formerly BitRemit) | Crypto → mobile-money remittances to Cameroon (MTN MoMo, Orange Money), KYC/AML/OFAC design | In architecture |
 | 🎥 **n8n AI Video Pipeline** | Automated multi-scene Veo video production | Demo on request |
